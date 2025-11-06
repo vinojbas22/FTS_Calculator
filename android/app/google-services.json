@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "859929315634",
+    "project_id": "simplemath-b9af4",
+    "storage_bucket": "simplemath-b9af4.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:859929315634:android:e5d46585804eae6a33ef2b",
+        "android_client_info": {
+          "package_name": "com.fts.cal"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAPcZdHQkgRtLyCV9qkuSSRVmWiu3UIVtg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
